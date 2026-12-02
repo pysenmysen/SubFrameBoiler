@@ -1,0 +1,248 @@
+/*
+ * Theme import for Subframe: Theme › Import. Built once from the Figma template's export
+ * (E-com [Template 2.0], test-template/src/theme.css). After the upload the theme lives in
+ * Subframe and this file is only a record. The app gets src/ui/theme.css from Subframe's sync.
+ * The rules are in design/TOKENS.md.
+ */
+
+@theme {
+  /* Primitives: only semantic tokens use these */
+  --color-base-black: rgb(0 0 0);
+  --color-base-gray-800: rgb(32 32 32);
+  --color-base-gray-700: rgb(62 62 62);
+  --color-base-gray-600: rgb(89 89 89);
+  --color-base-gray-400: rgb(149 149 149);
+  --color-base-gray-300: rgb(212 212 212);
+  --color-base-gray-200: rgb(234 234 234);
+  --color-base-gray-100: rgb(247 247 247);
+  --color-base-white: rgb(255 255 255);
+  --color-base-black-50: rgb(0 0 0 / 0.5);
+  --color-base-black-25: rgb(0 0 0 / 0.25);
+  --color-base-black-0: rgb(0 0 0 / 0);
+  --color-semantic-green-500: rgb(73 122 82);
+  --color-semantic-yellow-500: rgb(221 147 53);
+  --color-semantic-red-900: rgb(46 21 19);
+  --color-semantic-red-500: rgb(187 39 26);
+  --color-semantic-red-300: rgb(239 125 115);
+  --color-semantic-red-100: rgb(251 236 235);
+  --color-semantic-blue-500: rgb(0 102 255);
+  --color-base-white-50: rgb(255 255 255 / 0.5);
+  --color-base-white-25: rgb(255 255 255 / 0.25);
+  --color-base-white-0: rgb(255 255 255 / 0);
+
+  /* Semantic, light. Dark values are in .dark below */
+  --color-content-primary: var(--color-base-black);
+  --color-content-secondary: var(--color-base-gray-600);
+  --color-content-disabled: var(--color-base-gray-400);
+  --color-background: var(--color-base-white);
+  --color-border: var(--color-base-gray-100);
+  --color-background-surface: var(--color-base-gray-100);
+  --color-focus: var(--color-semantic-blue-500);
+  --color-breadcrumb: var(--color-base-gray-600);
+  --color-scroll-thumb: var(--color-base-black-50);
+  --color-breadcrumb-hover: var(--color-base-gray-700);
+  --color-breadcrumb-pressed: var(--color-base-gray-800);
+  --color-breadcrumb-current: var(--color-base-black);
+  --color-scroll-track: var(--color-base-black-25);
+  --color-link: var(--color-base-black);
+  --color-link-hover: var(--color-base-gray-800);
+  --color-link-pressed: var(--color-base-gray-700);
+  --color-link-disabled: var(--color-base-gray-600);
+  --color-gradient-hard: var(--color-base-white);
+  --color-gradient-soft: var(--color-base-white-25);
+  --color-gradient-transparent: var(--color-base-white-0);
+  --color-overlay-backdrop: var(--color-base-black-25);
+  --color-button-primary-fill: var(--color-base-black);
+  --color-input-fill: var(--color-base-white);
+  --color-input-fill-disabled: var(--color-base-gray-100);
+  --color-input-border: var(--color-base-gray-300);
+  --color-input-border-hover: var(--color-base-gray-400);
+  --color-input-border-focus: var(--color-base-gray-600);
+  --color-input-error: var(--color-semantic-red-500);
+  --color-input-label: var(--color-base-gray-600);
+  --color-button-primary-fill-hover: var(--color-base-gray-800);
+  --color-button-primary-fill-pressed: var(--color-base-gray-700);
+  --color-button-primary-fill-disabled: var(--color-base-gray-600);
+  --color-button-primary-content: var(--color-base-white);
+  --color-button-primary-content-hover: var(--color-base-gray-200);
+  --color-button-primary-content-disabled: var(--color-base-gray-400);
+  --color-feedback-error-fill: var(--color-semantic-red-100);
+  --color-feedback-error-content: var(--color-semantic-red-500);
+  --color-badge-primary-fill: var(--color-base-black);
+  --color-error: var(--color-semantic-red-500);
+  --color-warning: var(--color-semantic-yellow-500);
+  --color-success: var(--color-semantic-green-500);
+  --color-badge-primary-content: var(--color-base-white);
+  --color-badge-sale-fill: var(--color-semantic-red-500);
+  --color-badge-sale-content: var(--color-base-white);
+  --color-button-primary-border: var(--color-base-black);
+  --color-input-value: var(--color-base-black);
+  --color-input-value-disabled: var(--color-base-gray-600);
+  --color-input-message: var(--color-base-gray-600);
+  --color-input-placeholder: var(--color-base-gray-600);
+  --color-input-option-fill: var(--color-input-fill);
+  --color-input-option-fill-hover: var(--color-base-gray-100);
+  --color-input-option-fill-active: var(--color-base-gray-300);
+  --color-input-option-fill-disabled: var(--color-base-gray-100);
+  --color-input-option-border: var(--color-base-gray-400);
+  --color-input-check-disabled: var(--color-base-gray-400);
+  --color-button-secondary-fill: var(--color-base-white);
+  --color-button-secondary-fill-hover: var(--color-base-gray-200);
+  --color-button-secondary-fill-pressed: var(--color-base-gray-300);
+  --color-button-secondary-fill-disabled: var(--color-base-gray-100);
+  --color-button-secondary-content: var(--color-base-black);
+  --color-button-secondary-border: var(--color-base-gray-400);
+  --color-button-secondary-content-hover: var(--color-base-gray-800);
+  --color-button-primary-border-disabled: var(--color-base-gray-600);
+  --color-button-secondary-content-pressed: var(--color-base-gray-700);
+  --color-button-secondary-content-disabled: var(--color-base-gray-600);
+  --color-button-secondary-border-disabled: var(--color-base-gray-200);
+
+  /* Subframe's defaults, pointed at ours so new elements start on our tokens */
+  --color-brand-primary: var(--color-button-primary-fill);
+  --color-default-font: var(--color-content-primary);
+  --color-subtext-color: var(--color-content-secondary);
+  --color-neutral-border: var(--color-border);
+  --color-default-background: var(--color-background);
+
+  /* Type: one token per style, each with its family. Uppercase styles get the uppercase class where used */
+  --text-primary-72-100: 72px;
+  --text-primary-72-100--font-weight: 400;
+  --text-primary-72-100--letter-spacing: 0em;
+  --text-primary-72-100--line-height: 72px;
+  --font-primary-72-100: "Comic Sans MS";
+  --text-primary-48-100: 48px;
+  --text-primary-48-100--font-weight: 400;
+  --text-primary-48-100--letter-spacing: 0em;
+  --text-primary-48-100--line-height: 48px;
+  --font-primary-48-100: "Comic Sans MS";
+  --text-primary-38-100: 38px;
+  --text-primary-38-100--font-weight: 400;
+  --text-primary-38-100--letter-spacing: 0em;
+  --text-primary-38-100--line-height: 38px;
+  --font-primary-38-100: "Comic Sans MS";
+  --text-primary-32-100: 32px;
+  --text-primary-32-100--font-weight: 400;
+  --text-primary-32-100--letter-spacing: 0em;
+  --text-primary-32-100--line-height: 32px;
+  --font-primary-32-100: "Comic Sans MS";
+  --text-primary-24-120: 24px;
+  --text-primary-24-120--font-weight: 400;
+  --text-primary-24-120--letter-spacing: 0em;
+  --text-primary-24-120--line-height: 28.8px;
+  --font-primary-24-120: "Comic Sans MS";
+  --text-secondary-16-120: 16px;
+  --text-secondary-16-120--font-weight: 400;
+  --text-secondary-16-120--letter-spacing: 0em;
+  --text-secondary-16-120--line-height: 19.2px;
+  --font-secondary-16-120: "Arial";
+  --text-secondary-14-120: 14px;
+  --text-secondary-14-120--font-weight: 400;
+  --text-secondary-14-120--letter-spacing: 0em;
+  --text-secondary-14-120--line-height: 16.8px;
+  --font-secondary-14-120: "Arial";
+  --text-secondary-12-120: 12px;
+  --text-secondary-12-120--font-weight: 400;
+  --text-secondary-12-120--letter-spacing: 0em;
+  --text-secondary-12-120--line-height: 14.4px;
+  --font-secondary-12-120: "Arial";
+  --text-misc-14-100: 14px;
+  --text-misc-14-100--font-weight: 400;
+  --text-misc-14-100--letter-spacing: 0em;
+  --text-misc-14-100--line-height: 14px;
+  --font-misc-14-100: "Arial";
+  --text-misc-14-100-uc: 14px;
+  --text-misc-14-100-uc--font-weight: 400;
+  --text-misc-14-100-uc--letter-spacing: 0.02em;
+  --text-misc-14-100-uc--line-height: 14px;
+  --font-misc-14-100-uc: "Arial";
+  --text-misc-12-100: 12px;
+  --text-misc-12-100--font-weight: 400;
+  --text-misc-12-100--letter-spacing: 0em;
+  --text-misc-12-100--line-height: 12px;
+  --font-misc-12-100: "Arial";
+  --text-misc-12-100-uc: 12px;
+  --text-misc-12-100-uc--font-weight: 400;
+  --text-misc-12-100-uc--letter-spacing: 0.02em;
+  --text-misc-12-100-uc--line-height: 12px;
+  --font-misc-12-100-uc: "Arial";
+  --text-misc-inputswitch: 16px;
+  --text-misc-inputswitch--font-weight: 400;
+  --text-misc-inputswitch--letter-spacing: 0em;
+  --text-misc-inputswitch--line-height: 16px;
+  --font-misc-inputswitch: "Arial";
+
+  /* Corners */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-pill: 9999px;
+  --radius-focus: 2px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 4px 0 var(--color-overlay-backdrop);
+}
+
+/* Semantic, dark. A token not listed (focus, error, warning, success) keeps its light value */
+.dark {
+  --color-content-primary: var(--color-base-white);
+  --color-content-secondary: var(--color-base-gray-400);
+  --color-content-disabled: var(--color-base-gray-600);
+  --color-background: var(--color-base-black);
+  --color-border: var(--color-base-white-25);
+  --color-background-surface: var(--color-base-gray-800);
+  --color-breadcrumb: var(--color-base-gray-300);
+  --color-scroll-thumb: var(--color-base-white-50);
+  --color-breadcrumb-hover: var(--color-base-gray-200);
+  --color-breadcrumb-pressed: var(--color-base-gray-100);
+  --color-breadcrumb-current: var(--color-base-white);
+  --color-scroll-track: var(--color-base-white-25);
+  --color-link: var(--color-base-white);
+  --color-link-hover: var(--color-base-gray-100);
+  --color-link-pressed: var(--color-base-gray-200);
+  --color-link-disabled: var(--color-base-gray-400);
+  --color-gradient-hard: var(--color-base-black);
+  --color-gradient-soft: var(--color-base-black-25);
+  --color-gradient-transparent: var(--color-base-black-0);
+  --color-overlay-backdrop: var(--color-base-white-25);
+  --color-button-primary-fill: var(--color-base-white);
+  --color-input-fill: var(--color-base-black);
+  --color-input-fill-disabled: var(--color-base-gray-600);
+  --color-input-border: var(--color-base-white-25);
+  --color-input-border-hover: var(--color-base-white-50);
+  --color-input-border-focus: var(--color-base-white);
+  --color-input-error: var(--color-semantic-red-300);
+  --color-input-label: var(--color-base-gray-100);
+  --color-button-primary-fill-hover: var(--color-base-gray-100);
+  --color-button-primary-fill-pressed: var(--color-base-gray-200);
+  --color-button-primary-fill-disabled: var(--color-base-gray-300);
+  --color-button-primary-content: var(--color-base-black);
+  --color-button-primary-content-hover: var(--color-base-gray-800);
+  --color-button-primary-content-disabled: var(--color-base-gray-700);
+  --color-feedback-error-fill: var(--color-semantic-red-900);
+  --color-feedback-error-content: var(--color-semantic-red-100);
+  --color-badge-primary-fill: var(--color-base-white);
+  --color-badge-primary-content: var(--color-base-black);
+  --color-badge-sale-fill: var(--color-base-white);
+  --color-badge-sale-content: var(--color-semantic-red-500);
+  --color-button-primary-border: var(--color-base-white);
+  --color-input-value: var(--color-base-white);
+  --color-input-value-disabled: var(--color-base-gray-100);
+  --color-input-message: var(--color-base-gray-100);
+  --color-input-placeholder: var(--color-base-gray-400);
+  --color-input-option-fill: var(--color-base-black);
+  --color-input-option-fill-hover: var(--color-base-gray-600);
+  --color-input-option-fill-active: var(--color-base-gray-400);
+  --color-input-option-fill-disabled: var(--color-input-option-fill);
+  --color-input-option-border: var(--color-base-gray-100);
+  --color-button-secondary-fill: var(--color-base-black);
+  --color-button-secondary-fill-hover: var(--color-base-gray-800);
+  --color-button-secondary-fill-pressed: var(--color-base-gray-700);
+  --color-button-secondary-fill-disabled: var(--color-base-gray-600);
+  --color-button-secondary-content: var(--color-base-white);
+  --color-button-secondary-border: var(--color-base-gray-600);
+  --color-button-secondary-content-hover: var(--color-base-gray-200);
+  --color-button-primary-border-disabled: var(--color-base-gray-100);
+  --color-button-secondary-content-pressed: var(--color-base-gray-300);
+  --color-button-secondary-content-disabled: var(--color-base-gray-400);
+  --color-button-secondary-border-disabled: var(--color-base-gray-800);
+}

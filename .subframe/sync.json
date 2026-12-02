@@ -1,0 +1,7 @@
+{
+  "directory": "./src/ui",
+  "importAlias": "@/ui/*",
+  "projectId": "a416bf4c2a8d",
+  "teamId": 52712,
+  "cssType": "tailwind-v4"
+}

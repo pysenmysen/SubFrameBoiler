@@ -1,0 +1,4 @@
+/* Tailwind's own colours off, so only the Subframe theme's tokens exist. See design/TOKENS.md. */
+@theme {
+  --color-*: initial;
+}

@@ -1,0 +1,272 @@
+@theme {
+  /* badge */
+  --color-badge-pri-fill: rgb(34 34 34);
+  --color-badge-pri-label: rgb(255 255 255);
+  --color-badge-qua-fill: rgb(231 34 46);
+  --color-badge-qua-label: rgb(255 255 255);
+  --color-badge-sec-fill: rgb(255 255 255);
+  --color-badge-sec-label: rgb(34 34 34);
+  --color-badge-ter-fill: rgb(248 243 240);
+  --color-badge-ter-label: rgb(34 34 34);
+
+  /* base */
+  --color-base-beige: rgb(237 230 224);
+  --color-base-beige-200: rgb(248 243 240);
+  --color-base-beige-400: rgb(242 237 233);
+  --color-base-beige-800: rgb(230 222 215);
+  --color-base-black: rgb(34 34 34);
+  --color-base-black-200: rgb(64 64 64);
+  --color-base-black-400: rgb(51 51 51);
+  --color-base-black-800: rgb(17 17 17);
+  --color-base-red: rgb(231 34 46);
+  --color-base-red-200: rgb(234 97 105);
+  --color-base-red-400: rgb(232 65 75);
+  --color-base-red-600: rgb(215 32 43);
+  --color-base-red-800: rgb(202 30 40);
+  --color-base-white: rgb(255 255 255);
+
+  /* btn */
+  --color-btn-pri-fill: rgb(34 34 34);
+  --color-btn-pri-fill-active: rgb(17 17 17);
+  --color-btn-pri-fill-disabled: rgb(34 34 34 / 0.65);
+  --color-btn-pri-fill-hover: rgb(51 51 51);
+  --color-btn-pri-label: rgb(255 255 255);
+  --color-btn-pri-label-active: rgb(255 255 255);
+  --color-btn-pri-label-disabled: rgb(255 255 255 / 0.65);
+  --color-btn-pri-label-hover: rgb(255 255 255);
+  --color-btn-quickshop-fill: rgb(34 34 34);
+  --color-btn-quickshop-fill-active: rgb(17 17 17);
+  --color-btn-quickshop-fill-base: rgb(255 255 255);
+  --color-btn-quickshop-fill-disabled: rgb(34 34 34 / 0.65);
+  --color-btn-quickshop-fill-hover: rgb(51 51 51);
+  --color-btn-quickshop-label: rgb(255 255 255);
+  --color-btn-quickshop-label-disabled: rgb(255 255 255 / 0.65);
+  --color-btn-sec-fill: rgb(237 230 224);
+  --color-btn-sec-fill-active: rgb(230 222 215);
+  --color-btn-sec-fill-disabled: rgb(237 230 224 / 0.65);
+  --color-btn-sec-fill-hover: rgb(242 237 233);
+  --color-btn-sec-label: rgb(34 34 34);
+  --color-btn-sec-label-active: rgb(34 34 34);
+  --color-btn-sec-label-disabled: rgb(34 34 34 / 0.65);
+  --color-btn-sec-label-hover: rgb(34 34 34);
+  --color-btn-ter-fill: rgb(231 34 46);
+  --color-btn-ter-fill-active: rgb(215 32 43);
+  --color-btn-ter-fill-disabled: rgb(231 34 46 / 0.65);
+  --color-btn-ter-fill-hover: rgb(232 65 75);
+  --color-btn-ter-label: rgb(255 255 255);
+  --color-btn-ter-label-active: rgb(255 255 255);
+  --color-btn-ter-label-disabled: rgb(255 255 255 / 0.65);
+  --color-btn-ter-label-hover: rgb(255 255 255);
+  --color-btn-variant-fill: rgb(242 237 233);
+  --color-btn-variant-fill-active: rgb(230 222 215);
+  --color-btn-variant-fill-disabled: rgb(237 230 224 / 0.4);
+  --color-btn-variant-fill-hover: rgb(237 230 224);
+  --color-btn-variant-label: rgb(34 34 34);
+  --color-btn-variant-label-disabled: rgb(34 34 34 / 0.65);
+
+  /* canvas */
+  --color-canvas-bg: rgb(255 255 255);
+  --color-canvas-border: rgb(242 237 233);
+  --color-canvas-layer: rgb(237 230 224);
+  --color-canvas-overlay: rgb(17 17 17 / 0.25);
+  --color-canvas-surface: rgb(248 243 240);
+
+  /* focus */
+  --color-focus: rgb(26 71 192);
+  --color-focus-dark: rgb(91 143 245);
+  --color-focus-default: rgb(26 71 192);
+  --color-focus-red: rgb(214 235 255);
+
+  /* ghost */
+  --color-ghost-beige-0: rgb(237 230 224 / 0);
+  --color-ghost-beige-200-0: rgb(248 243 240 / 0);
+  --color-ghost-beige-200-25: rgb(248 243 240 / 0.25);
+  --color-ghost-beige-200-40: rgb(248 243 240 / 0.4);
+  --color-ghost-beige-200-65: rgb(248 243 240 / 0.65);
+  --color-ghost-beige-25: rgb(237 230 224 / 0.25);
+  --color-ghost-beige-40: rgb(237 230 224 / 0.4);
+  --color-ghost-beige-400-0: rgb(237 230 224 / 0.4);
+  --color-ghost-beige-400-25: rgb(237 230 224 / 0.25);
+  --color-ghost-beige-400-40: rgb(237 230 224 / 0.4);
+  --color-ghost-beige-400-65: rgb(237 230 224 / 0.65);
+  --color-ghost-beige-65: rgb(237 230 224 / 0.65);
+  --color-ghost-black-0: rgb(17 17 17 / 0);
+  --color-ghost-black-25: rgb(17 17 17 / 0.25);
+  --color-ghost-black-40: rgb(34 34 34 / 0.4);
+  --color-ghost-black-65: rgb(34 34 34 / 0.65);
+  --color-ghost-red-0: rgb(231 34 46 / 0);
+  --color-ghost-red-25: rgb(231 34 46 / 0.25);
+  --color-ghost-red-40: rgb(231 34 46 / 0.4);
+  --color-ghost-red-600-0: rgb(202 30 40 / 0);
+  --color-ghost-red-600-25: rgb(202 30 40 / 0.25);
+  --color-ghost-red-600-40: rgb(202 30 40 / 0.4);
+  --color-ghost-red-600-65: rgb(202 30 40 / 0.65);
+  --color-ghost-red-65: rgb(231 34 46 / 0.65);
+  --color-ghost-white-0: rgb(255 255 255 / 0);
+  --color-ghost-white-25: rgb(255 255 255 / 0.25);
+  --color-ghost-white-40: rgb(255 255 255 / 0.4);
+  --color-ghost-white-65: rgb(255 255 255 / 0.65);
+  --color-ghost-white-80: rgb(255 255 255 / 0.8);
+
+  /* gradient */
+  --color-gradient-0: rgb(255 255 255 / 0);
+  --color-gradient-40: rgb(255 255 255 / 0.4);
+  --color-gradient-100: rgb(255 255 255);
+  --color-gradient-canvas-0: rgb(248 243 240 / 0);
+  --color-gradient-canvas-100: rgb(248 243 240);
+  --color-gradient-canvas-40: rgb(248 243 240 / 0.4);
+
+  /* header */
+  --color-header-background: rgb(255 255 255);
+  --color-header-border-bottom-color: rgb(242 237 233);
+  --color-header-solid-background: rgb(255 255 255);
+  --color-header-solid-border-bottom-color: rgb(242 237 233);
+  --color-header-solid-color: rgb(34 34 34);
+  --color-header-text-color: rgb(34 34 34);
+  --color-header-transparent-border-bottom-color: rgb(0 0 0 / 0);
+  --color-header-fill: var(--color-base-red);
+  --color-header-content: var(--color-base-white);
+  --color-header-item-fill-hover: var(--color-ghost-white-25);
+
+  /* input */
+  --color-input-border: rgb(242 237 233);
+  --color-input-border-active: rgb(230 222 215);
+  --color-input-border-error: rgb(231 34 46 / 0.4);
+  --color-input-border-hover: rgb(237 230 224);
+  --color-input-content: rgb(34 34 34);
+  --color-input-content-active: rgb(34 34 34);
+  --color-input-content-hover: rgb(64 64 64);
+  --color-input-content-placeholder: rgb(34 34 34 / 0.4);
+  --color-input-fill: rgb(255 255 255);
+  --color-input-fill-disabled: rgb(237 230 224 / 0.25);
+  --color-input-label: rgb(34 34 34 / 0.65);
+  --color-input-label-disabled: rgb(34 34 34 / 0.65);
+  --color-input-label-error: rgb(231 34 46);
+
+  /* progress */
+  --color-progress-marker-active-bg: rgb(202 30 40);
+  --color-progress-marker-active-color: rgb(255 255 255);
+  --color-progress-marker-badge-bg: rgb(34 34 34);
+  --color-progress-marker-badge-color: rgb(255 255 255);
+  --color-progress-marker-bg: rgb(237 230 224);
+  --color-progress-marker-color: rgb(34 34 34);
+  --color-progress-track-active-bg: rgb(215 32 43);
+  --color-progress-track-bg: rgb(248 243 240);
+
+  /* scrollbar */
+  --color-scrollbar-color: rgb(237 230 224);
+  --color-scrollbar-thumb-color: rgb(17 17 17 / 0.25);
+
+  /* semantic */
+  --color-semantic-error: rgb(205 12 25);
+  --color-semantic-green: rgb(41 115 78);
+  --color-semantic-red: rgb(205 12 25);
+  --color-semantic-success: rgb(41 115 78);
+  --color-semantic-warning: rgb(245 169 72);
+  --color-semantic-yellow: rgb(245 169 72);
+
+  /* ui */
+  --color-ui-link-active: rgb(17 17 17);
+  --color-ui-link-hover: rgb(51 51 51);
+  --color-ui-pri: rgb(34 34 34);
+  --color-ui-sale: rgb(231 34 46);
+  --color-ui-sec: rgb(34 34 34 / 0.65);
+  --color-ui-ter: rgb(34 34 34 / 0.4);
+
+  /* banner */
+  --color-banner-fill: var(--color-base-black-800);
+  --color-banner-content: var(--color-base-white);
+
+  /* hero */
+  --color-hero-fill: var(--color-base-beige-400);
+
+  /* Fonts */
+  --text-misc-14-100: 14px;
+  --text-misc-14-100--font-weight: 500;
+  --text-misc-14-100--letter-spacing: -0.01em;
+  --text-misc-14-100--line-height: 14px;
+  --text-misc-14-100-regular: 14px;
+  --text-misc-14-100-regular--font-weight: 400;
+  --text-misc-14-100-regular--letter-spacing: -0.01em;
+  --text-misc-14-100-regular--line-height: 14px;
+  --text-misc-12-100: 12px;
+  --text-misc-12-100--font-weight: 400;
+  --text-misc-12-100--letter-spacing: -0.01em;
+  --text-misc-12-100--line-height: 12px;
+  --text-heading-96-88: 96px;
+  --text-heading-96-88--font-weight: 800;
+  --text-heading-96-88--letter-spacing: 0em;
+  --text-heading-96-88--line-height: 88px;
+  --text-heading-56-52: 56px;
+  --text-heading-56-52--font-weight: 800;
+  --text-heading-56-52--letter-spacing: 0em;
+  --text-heading-56-52--line-height: 52px;
+
+  /* Font families */
+  --font-misc-14-100: Saans;
+  --font-misc-14-100-regular: Saans;
+  --font-misc-12-100: Saans;
+  --font-heading-96-88: dharma-gothic-e;
+  --font-heading-56-52: dharma-gothic-e;
+
+  /* Box shadows */
+
+  /* Border radiuses */
+  --radius-border-radius-input: 8px;
+  --radius-border-radius-lg: 40px;
+  --radius-border-radius-lg-hover: 44px;
+  --radius-border-radius-md: 32px;
+  --radius-border-radius-md-hover: 36px;
+  --radius-border-radius-overlay: 36px;
+  --radius-border-radius-overlay-inner: 32px;
+  --radius-border-radius-sm: 24px;
+  --radius-border-radius-sm-hover: 28px;
+  --radius-border-radius-xs: 8px;
+  --radius-border-radius-xs-hover: 12px;
+
+  /* Spacing */
+  --spacing-112: 28rem;
+  --spacing-144: 36rem;
+  --spacing-192: 48rem;
+  --spacing-256: 64rem;
+  --spacing-320: 80rem;
+}
+
+/* Container */
+@utility container {
+  padding-left: 16px;
+  padding-right: 16px;
+
+  @media (width >= theme(--breakpoint-sm)) {
+    padding-left: calc((100vw + 16px - 640px) / 2);
+    padding-right: calc((100vw + 16px - 640px) / 2);
+  }
+
+  @media (width >= theme(--breakpoint-md)) {
+    padding-left: calc((100vw + 16px - 768px) / 2);
+    padding-right: calc((100vw + 16px - 768px) / 2);
+  }
+
+  @media (width >= theme(--breakpoint-lg)) {
+    padding-left: calc((100vw + 16px - 1024px) / 2);
+    padding-right: calc((100vw + 16px - 1024px) / 2);
+  }
+
+  @media (width >= theme(--breakpoint-xl)) {
+    padding-left: calc((100vw + 16px - 1280px) / 2);
+    padding-right: calc((100vw + 16px - 1280px) / 2);
+  }
+
+  @media (width >= theme(--breakpoint-2xl)) {
+    padding-left: calc((100vw + 16px - 1536px) / 2);
+    padding-right: calc((100vw + 16px - 1536px) / 2);
+  }
+}
+
+@custom-variant desktop-md (@media (max-width: 1536px));
+@custom-variant desktop-sm (@media (max-width: 1280px));
+@custom-variant tablet-sm (@media (max-width: 1025px));
+@custom-variant tablet-lg (@media (max-width: 768px));
+@custom-variant mobile-lg (@media (max-width: 767px));
+@custom-variant mobile-md (@media (max-width: 390px));
+@custom-variant mobile-sm (@media (max-width: 320px));

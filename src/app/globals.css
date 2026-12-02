@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@import "./palette-off.css";
+@import "../ui/theme.css";
+
+/*
+ * Code only: what Subframe's theme can't hold. Subframe sync never touches this file.
+ * The rules are in design/TOKENS.md.
+ */
+
+/* Fonts: Subframe's theme names them but doesn't load them. Files from the Subframe project's custom fonts. */
+@font-face {
+  font-family: "Saans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://d1r3b4kb7q2y3g.cloudfront.net/prod/52712/b2ee46b1-4d78-4f7d-9aca-9f4c96e40ab3/3b8382a1-c246-4ad9-bfb8-e6b0f3c11251.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Saans";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("https://d1r3b4kb7q2y3g.cloudfront.net/prod/52712/b2ee46b1-4d78-4f7d-9aca-9f4c96e40ab3/179cc0d0-1a9f-4113-afb9-6d411023ac7b.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Saans";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://d1r3b4kb7q2y3g.cloudfront.net/prod/52712/b2ee46b1-4d78-4f7d-9aca-9f4c96e40ab3/55735da6-9c50-465a-a2db-da25f40a691e.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "dharma-gothic-e";
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://d1r3b4kb7q2y3g.cloudfront.net/prod/52712/4f907c71-00ab-4b29-b639-76e46a2d6b02/0059e45b-bed5-480e-ae96-1b81f0c72cc8.woff2") format("woff2");
+}
+
+/* Motion presets: duration-[name] with ease-[name], from the template */
+@theme {
+  --ease-micro: ease-in;
+  --ease-move: ease-in;
+  --ease-overlay-in: ease-in;
+  --ease-overlay-out: cubic-bezier(1, -0.006, 1, 1);
+  --ease-loop: linear;
+  --ease-reveal: ease-in;
+}
+
+@utility duration-micro { --tw-duration: 100ms; transition-duration: 100ms; }
+@utility duration-move { --tw-duration: 300ms; transition-duration: 300ms; }
+@utility duration-overlay-in { --tw-duration: 400ms; transition-duration: 400ms; }
+@utility duration-overlay-out { --tw-duration: 200ms; transition-duration: 200ms; }
+@utility duration-loop { --tw-duration: 200ms; transition-duration: 200ms; }
+@utility duration-reveal { --tw-duration: 600ms; transition-duration: 600ms; }
+
+/* Scroll bar */
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-scroll-thumb) var(--color-scroll-track);
+  }
+}
+
+@utility texture-noise {
+  position: relative;
+  &::after { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.25'/%3E%3C/svg%3E"); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-property: opacity !important; animation: none !important; }
+}
+
+/* Gradients, on the semantic stops so they follow dark mode */
+@utility bg-gradient-soft-down {
+  background-image: linear-gradient(180deg, var(--color-gradient-soft) 0%, var(--color-gradient-transparent) 100%);
+}
+
+@utility bg-gradient-soft-up {
+  background-image: linear-gradient(0deg, var(--color-gradient-soft) 0%, var(--color-gradient-transparent) 100%);
+}
+
+@utility bg-gradient-soft-left {
+  background-image: linear-gradient(270deg, var(--color-gradient-soft) 0%, var(--color-gradient-transparent) 100%);
+}
+
+@utility bg-gradient-soft-right {
+  background-image: linear-gradient(90deg, var(--color-gradient-soft) 0%, var(--color-gradient-transparent) 100%);
+}
+
+@utility bg-gradient-hard-down {
+  background-image: linear-gradient(180deg, var(--color-gradient-hard) 0%, var(--color-gradient-transparent) 100%);
+}
+
+@utility bg-gradient-hard-up {
+  background-image: linear-gradient(0deg, var(--color-gradient-hard) 0%, var(--color-gradient-transparent) 100%);
+}
+
+@utility bg-gradient-hard-left {
+  background-image: linear-gradient(270deg, var(--color-gradient-hard) 0%, var(--color-gradient-transparent) 100%);
+}
+
+@utility bg-gradient-hard-right {
+  background-image: linear-gradient(90deg, var(--color-gradient-hard) 0%, var(--color-gradient-transparent) 100%);
+}
+
+/* Helpers */
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@utility grid-rows-0fr {
+  grid-template-rows: 0fr;
+}
+
+@utility grid-rows-1fr {
+  grid-template-rows: 1fr;
+}
+
+@utility clip-focus-margin {
+  overflow: clip;
+  overflow-clip-margin: 2px;
+}
+
+/* Page defaults, on the theme's tokens once Subframe's sync has written them */
+html {
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-content-primary);
+  font-family: var(--font-secondary-16-120);
+  font-size: var(--text-secondary-16-120);
+  line-height: var(--text-secondary-16-120--line-height);
+}
